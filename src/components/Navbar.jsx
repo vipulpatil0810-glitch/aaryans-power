@@ -68,14 +68,14 @@ export default function Navbar({ onOpenQuote }) {
 
           {/* Right Action Buttons */}
           <div className="hidden sm:flex items-center space-x-3">
-            <a
-              href="/datasheet.pdf"
-              download
-              className="px-3.5 py-2 rounded-xl text-xs font-mono font-medium text-slate-300 bg-slate-900 border border-slate-800 hover:border-slate-700 hover:text-white transition-all flex items-center gap-1.5"
-            >
-              <Download className="w-3.5 h-3.5 text-emerald-400" />
-              Datasheet
-            </a>
+           <a
+  href="/AARYANS_POWER_Brochure.pdf"
+  download="AARYANS_POWER_Brochure.pdf"
+  className="px-3.5 py-2 rounded-xl text-xs font-mono font-medium text-slate-300 bg-slate-900 border border-slate-800 hover:border-slate-700 hover:text-white transition-all flex items-center gap-1.5"
+>
+  <Download className="w-3.5 h-3.5 text-emerald-400" />
+  Datasheet
+</a>
 
             <button
               onClick={onOpenQuote}
@@ -121,13 +121,13 @@ export default function Navbar({ onOpenQuote }) {
 
           <div className="pt-2 border-t border-slate-800/80 flex flex-col gap-2">
             <a
-              href="/datasheet.pdf"
-              download
-              className="w-full justify-center px-4 py-2.5 rounded-xl text-xs font-mono font-medium text-slate-300 bg-slate-900 border border-slate-800 flex items-center gap-2"
-            >
-              <Download className="w-3.5 h-3.5 text-emerald-400" />
-              Download Technical Datasheet
-            </a>
+  href="/AARYANS_POWER_Brochure.pdf"
+  download="AARYANS_POWER_Brochure.pdf"
+  className="w-full justify-center px-4 py-2.5 rounded-xl text-xs font-mono font-medium text-slate-300 bg-slate-900 border border-slate-800 flex items-center gap-2"
+>
+  <Download className="w-3.5 h-3.5 text-emerald-400" />
+  Download Technical Datasheet
+</a>
 
             <button
               onClick={() => {
