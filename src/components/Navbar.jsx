@@ -121,13 +121,13 @@ export default function Navbar({ onOpenQuote }) {
 
           <div className="pt-2 border-t border-slate-800/80 flex flex-col gap-2">
             <a
-  href="/AARYANS_POWER_Brochure.pdf"
-  download="AARYANS_POWER_Brochure.pdf"
-  className="w-full justify-center px-4 py-2.5 rounded-xl text-xs font-mono font-medium text-slate-300 bg-slate-900 border border-slate-800 flex items-center gap-2"
+          href="/AARYANS_POWER_Brochure.pdf"
+          download="AARYANS_POWER_Brochure.pdf"
+          className="w-full justify-center px-4 py-2.5 rounded-xl text-xs font-mono font-medium text-slate-300 bg-slate-900 border border-slate-800 flex items-center gap-2"
 >
-  <Download className="w-3.5 h-3.5 text-emerald-400" />
-  Download Technical Datasheet
-</a>
+             <Download className="w-3.5 h-3.5 text-emerald-400" />
+               Download Technical Datasheet
+             </a>
 
             <button
               onClick={() => {
