@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, ShieldCheck, Zap, Globe, Sparkles } from 'lucide-react';
+import { ArrowRight, Sparkles } from 'lucide-react';
 
 export default function Hero({ onOpenQuote }) {
   return (
@@ -45,17 +45,19 @@ export default function Hero({ onOpenQuote }) {
             </button>
             <a
               href="/AARYANS_POWER_Brochure.pdf"
-              download
+              download="AARYANS_POWER_Brochure.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="px-6 py-3.5 bg-slate-900 hover:bg-slate-800 border border-slate-700/80 text-slate-200 font-bold text-xs font-mono uppercase tracking-wider rounded-xl transition-all hover:border-slate-600 flex items-center gap-2"
             >
-              Download Tech Portfolio
+              Brochure
             </a>
           </div>
 
           {/* Live Platform Stats */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 pt-12 border-t border-slate-800/60 max-w-3xl mx-auto">
             <div className="p-4 rounded-2xl bg-slate-900/40 border border-slate-800/80 backdrop-blur-sm">
-              <span className="block text-2xl font-black font-mono text-emerald-400">6</span>
+              <span className="block text-2xl font-black font-mono text-emerald-400">5</span>
               <span className="text-[11px] font-mono text-slate-400 uppercase">Core Platforms</span>
             </div>
             <div className="p-4 rounded-2xl bg-slate-900/40 border border-slate-800/80 backdrop-blur-sm">

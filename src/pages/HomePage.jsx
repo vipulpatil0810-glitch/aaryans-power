@@ -2,37 +2,36 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { productsData } from '../Data/products';
 
-import { 
-  Shield, 
-  Cpu, 
-  Zap, 
-  ArrowRight, 
-  Award, 
-  CheckCircle2, 
-  Activity, 
-  Globe, 
-  Layers, 
-  FileText, 
-  Calculator 
+import {
+  Shield,
+  Cpu,
+  Zap,
+  ArrowRight,
+  CheckCircle2,
+  Activity,
+  Globe,
+  Layers,
+  FileText,
+  Calculator
 } from 'lucide-react';
 
 export default function HomePage({ onOpenQuote, onOpenBrochure, onOpenRoi }) {
   return (
-    <div className="bg-[#040810] text-slate-100 space-y-24 pb-24 overflow-hidden">
-      
+    <div className="bg-transparent text-slate-100 space-y-24 pb-24 overflow-hidden">
+
       {/* 1. HERO SECTION */}
       <section className="relative pt-16 pb-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-emerald-500/10 blur-[140px] pointer-events-none rounded-full" />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
-          
+
           <div className="lg:col-span-7 space-y-8">
             <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-slate-900/90 border border-emerald-500/30 text-emerald-400 text-xs font-mono font-semibold tracking-wider uppercase backdrop-blur-md">
               <Shield className="w-3.5 h-3.5 text-emerald-400" /> DeepTech Innovation Architecture
             </div>
 
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.1]">
-              Pioneering <span className="text-emerald-400">Green Hydrogen</span> & Aerospace Systems
+              Pioneering <span className="text-emerald-400">Green Hydrogen</span> &amp; Aerospace Systems
             </h1>
 
             <p className="text-base sm:text-lg text-slate-400 max-w-2xl leading-relaxed">
@@ -40,18 +39,18 @@ export default function HomePage({ onOpenQuote, onOpenBrochure, onOpenRoi }) {
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
-              <button 
+              <button
                 onClick={onOpenQuote}
                 className="px-8 py-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs sm:text-sm tracking-wide shadow-xl shadow-emerald-500/25 transition-all flex items-center gap-2.5 group cursor-pointer"
               >
                 Request Commercial Proposal <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </button>
-              
-              <button 
+
+              <button
                 onClick={onOpenBrochure}
                 className="px-7 py-4 rounded-xl bg-slate-900/80 hover:bg-slate-800 border border-slate-800 text-slate-200 font-bold text-xs sm:text-sm transition-all flex items-center gap-2 cursor-pointer"
               >
-                <FileText className="w-4 h-4 text-emerald-400" /> Executive Datasheet
+                <FileText className="w-4 h-4 text-emerald-400" /> Brochure
               </button>
             </div>
 
@@ -74,24 +73,29 @@ export default function HomePage({ onOpenQuote, onOpenBrochure, onOpenRoi }) {
 
           {/* Hero Showcase Frame */}
           <div className="lg:col-span-5 relative">
-            <div className="relative rounded-3xl overflow-hidden border border-slate-800/90 bg-slate-900/50 p-3 shadow-2xl backdrop-blur-xl">
-              <div className="relative h-96 sm:h-[420px] rounded-2xl overflow-hidden">
-                <img 
-                  src="/powerimage/mukti-vehicle.jpg" 
-                  alt="MUKTI Mobile Demonstrator" 
-                  className="w-full h-full object-cover"
+            <div className="relative rounded-3xl overflow-hidden border border-slate-800/90 bg-slate-900/50 p-3 shadow-2xl backdrop-blur-xl space-y-3">
+              <div className="relative h-72 sm:h-[310px] rounded-2xl overflow-hidden bg-slate-950">
+                <video
+                  src="/powerimage/mukti-video.mp4"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  className="w-full h-full object-contain"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent" />
-                
-                <div className="absolute top-4 right-4 px-3 py-1 rounded-md bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 font-mono text-[10px] font-bold uppercase backdrop-blur-md">
-                  Active Platform
-                </div>
+              </div>
 
-                <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-slate-950/90 border border-slate-800 backdrop-blur-md space-y-1">
-                  <span className="text-[10px] font-mono text-emerald-400 uppercase font-bold tracking-wider">Flagship Platform</span>
-                  <h3 className="text-sm font-bold text-white">MUKTI — Mobile Green H₂ Demonstrator</h3>
-                  <p className="text-[11px] text-slate-400">Complete value chain: Solar → Electrolysis → Storage → Fuel Cell</p>
-                </div>
+              {/* Compact Flagship Caption Below Video */}
+              <div className="px-3.5 py-2.5 rounded-xl bg-slate-950/90 border border-slate-800/90 space-y-0.5">
+                <span className="text-[9px] font-mono text-emerald-400 uppercase font-bold tracking-wider block">
+                  Flagship Platform
+                </span>
+                <h3 className="text-xs font-bold text-white leading-snug">
+                  MUKTI — Mobile Green H₂ Demonstrator
+                </h3>
+                <p className="text-[10px] text-slate-400 leading-tight">
+                  Solar → Electrolysis → Storage → Fuel Cell
+                </p>
               </div>
             </div>
           </div>
@@ -150,7 +154,7 @@ export default function HomePage({ onOpenQuote, onOpenBrochure, onOpenRoi }) {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         <div className="text-center max-w-3xl mx-auto space-y-3">
           <span className="text-xs font-mono text-emerald-400 font-bold uppercase tracking-widest">Engineering Framework</span>
-          <h2 className="text-3xl sm:text-4xl font-black text-white">DeepTech Pillars & Innovation Stack</h2>
+          <h2 className="text-3xl sm:text-4xl font-black text-white">DeepTech Pillars &amp; Innovation Stack</h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -168,7 +172,7 @@ export default function HomePage({ onOpenQuote, onOpenBrochure, onOpenRoi }) {
             <div className="w-12 h-12 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400">
               <Activity className="w-6 h-6" />
             </div>
-            <h3 className="text-lg font-bold text-white">Aerospace Propulsion R&D</h3>
+            <h3 className="text-lg font-bold text-white">Aerospace Propulsion R&amp;D</h3>
             <p className="text-xs text-slate-400 leading-relaxed">
               Precision ground testbeds analyzing H₂–O₂ high-speed combustion, thrust measurement, telemetry, and high-altitude propulsion parameters.
             </p>
@@ -190,11 +194,11 @@ export default function HomePage({ onOpenQuote, onOpenBrochure, onOpenRoi }) {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
-            <span className="text-xs font-mono text-emerald-400 font-bold uppercase tracking-widest">Defense & Clean Energy Portfolio</span>
+            <span className="text-xs font-mono text-emerald-400 font-bold uppercase tracking-widest">Defense &amp; Clean Energy Portfolio</span>
             <h2 className="text-3xl font-black text-white mt-1">DeepTech Systems Showcase</h2>
           </div>
-          <Link 
-            to="/products" 
+          <Link
+            to="/products"
             className="text-xs font-mono font-bold text-emerald-400 hover:text-emerald-300 transition-colors flex items-center gap-1.5"
           >
             Explore Complete Portfolio →
@@ -217,8 +221,8 @@ export default function HomePage({ onOpenQuote, onOpenBrochure, onOpenRoi }) {
               </div>
 
               <div className="px-6 pb-6 pt-2">
-                <Link 
-                  to={`/products/${item.id}`} 
+                <Link
+                  to={`/products/${item.id}`}
                   className="w-full py-3 rounded-xl bg-slate-950 border border-slate-800 hover:bg-emerald-500 hover:text-slate-950 text-emerald-400 font-bold text-xs font-mono transition-all flex items-center justify-center gap-2"
                 >
                   Technical Specification Dashboard <ArrowRight className="w-3.5 h-3.5" />
@@ -236,13 +240,13 @@ export default function HomePage({ onOpenQuote, onOpenBrochure, onOpenRoi }) {
             <span className="text-xs font-mono text-emerald-400 font-bold uppercase tracking-widest flex items-center gap-2">
               <Calculator className="w-4 h-4" /> Commercial Energy Estimator
             </span>
-            <h3 className="text-2xl sm:text-4xl font-black text-white">Calculate Solar & Green H₂ Fuel Cell ROI</h3>
+            <h3 className="text-2xl sm:text-4xl font-black text-white">Calculate Solar &amp; Green H₂ Fuel Cell ROI</h3>
             <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
               Evaluate financial payback, annual electricity cost savings, and CO₂ reduction for integrating Aaryans Power zero-emission energy systems.
             </p>
           </div>
 
-          <button 
+          <button
             onClick={onOpenRoi}
             className="px-8 py-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs sm:text-sm tracking-wide shadow-xl shadow-emerald-500/20 transition-all shrink-0 cursor-pointer font-mono"
           >
