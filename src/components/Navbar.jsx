@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Zap, Calculator, Menu, X } from 'lucide-react';
+import { Calculator, Menu, X } from 'lucide-react';
+
 
 export default function Navbar({ onOpenRoi }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -28,20 +29,13 @@ export default function Navbar({ onOpenRoi }) {
       {/* Main Navbar */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
         {/* Brand Logo */}
-        <Link to="/" className="flex items-center gap-3 group">
-          <div className="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 group-hover:bg-emerald-500 group-hover:text-slate-950 transition-all">
-            <Zap className="w-5 h-5" />
-          </div>
-          <div>
-            <span className="text-lg font-black tracking-wider text-white block leading-none">
-              AARYANS POWER
-            </span>
-            <span className="text-[9px] font-mono tracking-widest text-slate-400 uppercase mt-1 block">
-              HYDROGEN &amp; AEROSPACE INNOVATION
-            </span>
-          </div>
+        <Link to="/" className="flex items-center shrink-0">
+          <img
+            src="/powerimage/aaryans-power-logo.jpg"
+            alt="Aaryans Power - Hydrogen & Aerospace Innovation"
+            className="h-16 sm:h-20 w-auto object-contain block"
+          />
         </Link>
-
         {/* Desktop Navigation Links */}
         <nav className="hidden md:flex items-center gap-6">
           {navLinks.slice(0, 3).map((link) => (

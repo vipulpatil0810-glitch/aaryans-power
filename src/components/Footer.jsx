@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Zap, Phone, Mail, MapPin, MessageCircle } from 'lucide-react';
+import { Phone, Mail, MapPin, MessageCircle } from 'lucide-react';
 
 export default function Footer({ onOpenRoi }) {
   const whatsappNumber = "917744038427";
@@ -12,19 +12,19 @@ export default function Footer({ onOpenRoi }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-slate-800/80">
           <div className="md:col-span-5 space-y-4">
-            <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-lg bg-emerald-500 flex items-center justify-center text-slate-950">
-                <Zap className="w-5 h-5 stroke-[2.5]" />
-              </div>
-              <span className="text-lg font-extrabold tracking-tight text-white">
-                AARYANS <span className="text-emerald-400">POWER</span>
-              </span>
-            </div>
+            {/* Brand Logo (Bina Box Ke, Bada & Crisp) */}
+          <Link to="/" className="inline-flex items-center">
+  <img
+    src="/powerimage/aaryans-power-logo.jpg"
+    alt="Aaryans Power - Hydrogen & Aerospace Innovation"
+    className="h-16 sm:h-20 w-auto object-contain block"
+  />
+</Link>
             <p className="text-xs text-slate-400 leading-relaxed max-w-sm">
               Next-generation Green Hydrogen and Aerospace propulsion technologies engineered in India for high-end defense and clean energy transition.
             </p>
             <div className="pt-2">
-              <a 
+              <a  
                 href={whatsappUrl} 
                 target="_blank" 
                 rel="noopener noreferrer"
@@ -50,7 +50,7 @@ export default function Footer({ onOpenRoi }) {
               <ul className="space-y-2 text-xs text-slate-400">
                 <li><Link to="/" className="hover:text-emerald-400">Home Platform</Link></li>
                 <li><Link to="/products" className="hover:text-emerald-400">Technical Portfolio</Link></li>
-                <li><button onClick={onOpenRoi} className="hover:text-emerald-400 text-left">Solar ROI Estimator</button></li>
+                <li><button type="button" onClick={onOpenRoi} className="hover:text-emerald-400 text-left">Solar ROI Estimator</button></li>
                 <li><Link to="/faqs" className="hover:text-emerald-400">Knowledge Base</Link></li>
               </ul>
             </div>
